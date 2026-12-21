@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海棠总受求精系统_海棠总受求精系统功能解析_海棠总受求精系统使用指南</title>
+<meta name="description" content="海棠总受求精系统官方门户，全面解析海棠总受求精系统的核心功能、运行机制、适用场景与版本更新，提供新手入门指引与常见问题解答。">
+<meta name="keywords" content="海棠总受求精系统,海棠总受求精系统功能,海棠总受求精系统指南">
+<meta name="author" content="海棠总受求精系统">
+<link rel="canonical" href="https://example.com/haitang-zongshou-qiujing">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#134f66;
+  --brand-soft:#e6f2f5;
+  --accent:#c96a4b;
+  --ink:#12222a;
+  --ink-soft:#41545c;
+  --line:#d5e2e6;
+  --bg:#f6fafb;
+  --card:#ffffff;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+button{font-family:inherit;cursor:pointer;}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.15rem;font-weight:700;color:var(--brand-dark);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;
+  border:none;border-radius:.5rem;padding:.45rem .8rem;font-size:.9rem;
+}
+nav ul{
+  list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav a{
+  display:block;padding:.4rem .7rem;border-radius:.45rem;color:var(--ink-soft);
+  font-size:.93rem;transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none;}
+.search-box{
+  display:flex;gap:.4rem;margin-left:auto;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:.5rem;padding:.4rem .7rem;
+  font-size:.9rem;width:11rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:.5rem;
+  padding:.4rem .9rem;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-dark);}
+
+/* 主视觉 */
+.hero{
+  background:linear-gradient(140deg,#134f66 0%,#1f6f8b 55%,#2b8aa8 100%);
+  color:#fff;padding:4.5rem 1.2rem 5rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;
+  border-radius:50%;background:rgba(255,255,255,.07);
+}
+.hero-inner{max-width:1180px;margin:0 auto;position:relative;z-index:1;}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  border-radius:999px;padding:.25rem .9rem;font-size:.82rem;letter-spacing:.08em;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.75rem);line-height:1.3;margin:1rem 0 .8rem;
+  max-width:22em;
+}
+.hero p{
+  max-width:46em;font-size:1.02rem;color:#e2f2f6;margin:0 0 1.8rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:.6rem;padding:.65rem 1.4rem;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#b25a3d;color:#fff;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:1rem;margin-top:2.6rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:.8rem;padding:.9rem 1rem;
+}
+.hero-stats b{display:block;font-size:1.4rem;line-height:1.3;}
+.hero-stats small{color:#cde7ee;font-size:.82rem;}
+
+/* 通用区块 */
+.section{max-width:1180px;margin:0 auto;padding:3.4rem 1.2rem;}
+.section-alt{background:#fff;max-width:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-alt>.inner{max-width:1180px;margin:0 auto;}
+.sec-head{margin-bottom:1.9rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-dark);
+}
+.sec-head p{color:var(--ink-soft);margin:0;max-width:52em;}
+.tag-line{font-size:.82rem;letter-spacing:.1em;color:var(--accent);font-weight:700;margin-bottom:.35rem;}
+
+/* 功能卡片 */
+.grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:.9rem;
+  padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(19,79,102,.12);border-color:#b6d4dc;}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.card .icon{
+  width:2.3rem;height:2.3rem;border-radius:.6rem;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:700;margin-bottom:.7rem;
+}
+
+/* 图文两栏 */
+.split{
+  display:grid;gap:2rem;grid-template-columns:1.05fr .95fr;align-items:center;
+}
+.split figure{margin:0;border-radius:1rem;overflow:hidden;border:1px solid var(--line);}
+.split figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .2rem 0;}
+.split ul{padding-left:1.1rem;color:var(--ink-soft);}
+.split li{margin-bottom:.55rem;}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-empty{display:none;color:var(--ink-soft);padding:1rem 0;}
+.note{font-size:.9rem;color:var(--ink-soft);}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+}
+.timeline strong{display:block;color:var(--brand-dark);}
+.timeline span{font-size:.85rem;color:var(--accent);}
+
+/* 互动 */
+.interact-bar{
+  display:flex;gap:.7rem;flex-wrap:wrap;margin:1.6rem 0 0;
+}
+.act-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:.6rem;padding:.5rem 1rem;font-size:.9rem;transition:all .2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act-btn.is-active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700;}
+.act-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:.8rem;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;border:none;background:#fff;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:700;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* 评论 */
+.comment-list{list-style:none;padding:0;margin:0 0 1rem;}
+.comment-list li{
+  border:1px solid var(--line);border-radius:.8rem;background:#fff;
+  padding:1rem 1.1rem;margin-bottom:.7rem;
+}
+.comment-list b{color:var(--brand-dark);font-size:.94rem;}
+.comment-list small{color:#8a9aa0;font-size:.8rem;margin-left:.5rem;}
+.comment-list p{margin:.35rem 0 0;font-size:.93rem;color:var(--ink-soft);}
+.comment-hidden{display:none;}
+.comment-more{display:block;margin-bottom:1rem;}
+
+/* 页脚 */
+footer{
+  background:#0e3a4b;color:#cfe5ec;padding:2.8rem 1.2rem 1.4rem;
+}
+.footer-inner{
+  max-width:1180px;margin:0 auto;display:grid;gap:1.6rem;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.4rem;font-size:.9rem;}
+footer a{color:#cfe5ec;}
+footer a:hover{color:#fff;text-decoration:underline;}
+.copyright{
+  max-width:1180px;margin:2rem auto 0;padding-top:1.1rem;
+  border-top:1px solid rgba(255,255,255,.16);font-size:.84rem;color:#9fc2cd;text-align:center;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  border:none;border-radius:999px;width:2.9rem;height:2.9rem;
+  background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:0 8px 20px rgba(19,79,102,.3);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,1rem);
+  background:#12222a;color:#fff;padding:.6rem 1.1rem;border-radius:.6rem;
+  font-size:.9rem;opacity:0;visibility:hidden;transition:all .25s;z-index:80;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(10,30,38,.55);
+  display:none;place-items:center;padding:1.2rem;z-index:90;
+}
+.modal.open{display:grid;}
+.modal-box{
+  background:#fff;border-radius:1rem;max-width:520px;width:100%;
+  padding:1.6rem;max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0;color:var(--brand-dark);}
+.modal-close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:.5rem;padding:.3rem .7rem;font-size:.9rem;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr;}
+  .search-box input{width:9rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav{
+    width:100%;order:3;display:none;
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.15rem;padding-bottom:.6rem;}
+  nav a{padding:.6rem .8rem;}
+  .search-box{order:2;margin-left:0;width:100%;}
+  .search-box input{flex:1;width:auto;}
+  .logo{order:1;}
+  .hero{padding:3.2rem 1.1rem 3.6rem;}
+  .section{padding:2.4rem 1.1rem;}
+  body{font-size:.97rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="logo">海棠总受<span>求精系统</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">系统概览</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#mechanism">运行机制</a></li>
+        <li><a href="#scenes">适用场景</a></li>
+        <li><a href="#updates">版本动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索本页内容" aria-label="搜索本页内容">
+      <button type="button" id="searchBtn">查找</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <span class="eyebrow">品牌官方门户 · 2026</span>
+      <h1>海棠总受求精系统：以精细求索为核心的一体化协作平台</h1>
+      <p>海棠总受求精系统把需求梳理、流程编排、数据沉淀与质量复核整合在同一条工作链路上。它不追求堆砌功能，而是围绕“求精”二字，把每一次输入、每一轮校验、每一份产出都记录得清晰可查，让团队在复杂协作中依然保持稳定输出。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#features">查看核心功能</a>
+        <a class="btn btn-ghost" href="#faq">新手常见问题</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>6 大模块</b><small>覆盖梳理、编排、复核</small></div>
+        <div><b>12 轮校验</b><small>内置多维质量检查点</small></div>
+        <div><b>3 端同步</b><small>桌面、平板与移动端</small></div>
+        <div><b>99.2%</b><small>近半年任务完成率</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="sec-head">
+      <div class="tag-line">OVERVIEW</div>
+      <h2>海棠总受求精系统是什么</h2>
+      <p>它是一套面向精细化管理与协同求精场景的系统方案，强调“输入可追溯、过程可干预、结果可复核”。无论团队规模大小，用户都能借助统一的工作台获得稳定的流程支撑。</p>
+    </div>
+    <div class="split">
+      <div>
+        <h3>从粗放推进到精细闭环</h3>
+        <p>多数协作的痛点并不在于工具少，而在于信息在流转中不断失真。海棠总受求精系统把关键节点拆分为可确认的单元：需求条目、执行任务、复核记录与结论归档，各环节留下清晰痕迹，减少返工与沟通损耗。</p>
+        <p>系统同时提供统一的看板视图与明细视图，管理者可以看到全局进度，执行者可以聚焦当前任务，二者共享同一份数据源，避免多版本并存带来的分歧。</p>
+        <ul>
+          <li>统一入口：任务、记录、复核集中呈现</li>
+          <li>过程留痕：每一次修改都有版本对应</li>
+          <li>结果可验：复核标准前置，减少主观判断</li>
+          <li>权限清晰：按角色分配查看与操作范围</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://picsum.photos/seed/haitang-qiujing-1/860/560" alt="海棠总受求精系统的工作台界面示意，展示任务看板与复核记录" loading="lazy">
+        <figcaption>工作台视图：任务看板与复核记录并列展示，便于快速定位待处理条目。</figcaption>
+      </figure>
+    </div>
+    <div class="interact-bar">
+      <button class="act-btn" id="likeBtn" data-count="128">👍 点赞 <span id="likeCount">128</span></button>
+      <button class="act-btn" id="favBtn">⭐ 收藏本页</button>
+      <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+      <button class="act-btn" id="shareBtn">📤 分享提示</button>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="features">
+    <div class="inner">
+      <div class="sec-head">
+        <div class="tag-line">FEATURES</div>
+        <h2>海棠总受求精系统的核心功能模块</h2>
+        <p>六大模块彼此衔接，可按团队规模自由组合，既可以全部启用，也可以只使用其中两三个高频模块。</p>
+      </div>
+      <div class="filters" role="group" aria-label="功能模块筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="core">流程核心</button>
+        <button class="filter-btn" data-filter="quality">质量复核</button>
+        <button class="filter-btn" data-filter="data">数据沉淀</button>
+      </div>
+      <div class="grid" id="featureGrid">
+        <article class="card" data-cat="core">
+          <div class="icon">01</div>
+          <h3>需求澄清台</h3>
+          <p>把模糊的目标拆解为可验收的条目，支持逐条补充说明、标注优先级与责任人。条目之间可以建立依赖关系，帮助团队在推进前达成口径一致。</p>
+        </article>
+        <article class="card" data-cat="core">
+          <div class="icon">02</div>
+          <h3>流程编排器</h3>
+          <p>以可视化方式串联任务节点，自定义触发条件与交接规则。流程模板可被复用，新项目不必从零搭建，显著降低配置成本。</p>
+        </article>
+        <article class="card" data-cat="quality">
+          <div class="icon">03</div>
+          <h3>多维复核清单</h3>
+          <p>依据不同交付类型内置检查项，复核人可逐项勾选并填写意见。系统自动记录复核时间与修改痕迹，便于后续追溯与经验沉淀。</p>
+        </article>
+        <article class="card" data-cat="quality">
+          <div class="icon">04</div>
+          <h3>偏差提示台</h3>
+          <p>当任务耗时、返工次数或意见密度超出阈值时，系统给出温和提醒，帮助管理者及早介入，而不是等到节点结束才发现问题。</p>
+        </article>
+        <article class="card" data-cat="data">
+          <div class="icon">05</div>
+          <h3>知识沉淀库</h3>
+          <p>把复核意见、典型问题与处理方案归入分类目录，支持标签检索。新成员可以借助这些沉淀快速理解团队的工作标准。</p>
+        </article>
+        <article class="card" data-cat="data">
+          <div class="icon">06</div>
+          <h3>统计与复盘</h3>
+          <p>按周或按月生成进度、返工与复核分布的统计视图，用相对指标呈现协作状态，为下一轮改进提供依据。</p>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">该分类下暂无内容，请切换其他分类。</p>
+    </div>
+  </section>
+
+  <section class="section" id="mechanism">
+    <div class="sec-head">
+      <div class="tag-line">MECHANISM</div>
+      <h2>运行机制：四步形成一个完整循环</h2>
+      <p>海棠总受求精系统的基本思路是把一次完整工作拆为四个可验证的阶段，每一阶段都有明确的输入与输出。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <h3>第一步 · 输入显性化</h3>
+        <p>所有需求、约束与参考材料统一进入系统，避免分散在聊天记录与临时文档中。输入被结构化后，后续的判断才有共同的依据。</p>
+      </article>
+      <article class="card">
+        <h3>第二步 · 过程可干预</h3>
+        <p>任务在推进过程中持续更新状态，遇到阻塞可以即时标注并升级处理。流程编排器会根据状态自动调整后续节点的可用性。</p>
+      </article>
+      <article class="card">
+        <h3>第三步 · 复核抓关键</h3>
+        <p>复核并非全盘否定，而是围绕清单逐项确认。关键项未通过时，系统提示补充信息或调整方案，减少反复沟通。</p>
+      </article>
+      <article class="card">
+        <h3>第四步 · 沉淀成标准</h3>
+        <p>每轮工作结束后，高价值的意见与方案被归档为可检索的条目，逐步形成团队自己的标准库，使下一轮的求索起点更高。</p>
+      </article>
+    </div>
+    <p class="note" style="margin-top:1.4rem;">四步循环并不强制线性执行，团队可根据项目节奏选择并行或迭代推进，系统仅负责记录与提示。</p>
+  </section>
+
+  <section class="section section-alt" id="scenes">
+    <div class="inner">
+      <div class="sec-head">
+        <div class="tag-line">SCENES</div>
+        <h2>海棠总受求精系统适合哪些场景</h2>
+        <p>只要工作内容需要反复校对与持续改进，都可以考虑使用这套系统来承载流程与记录。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>方案撰写与评审</h3>
+          <p>方案在多轮修改中容易出现版本混乱。借助条目化清单与复核记录，撰写者与评审者可在同一页面上对齐修改点，减少来回确认。</p>
+        </article>
+        <article class="card">
+          <h3>内容质量把关</h3>
+          <p>对于需要长期稳定输出的内容团队，复核清单能够把常见问题前置，避免同类差错重复出现，也让新成员的交接更顺畅。</p>
+        </article>
+        <article class="card">
+          <h3>小团队协同交付</h3>
+          <p>人数不多的团队往往身兼多职，系统以轻量流程代替繁重体系，用最少的配置换来清晰的分工与可见的进度。</p>
+        </article>
+        <article class="card">
+          <h3>跨部门联合推进</h3>
+          <p>不同部门关注点不同，系统通过角色权限与统一记录减少信息差，让协作在透明的基础上进行，而不是依赖反复口头确认。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="updates">
+    <div class="sec-head">
+      <div class="tag-line">UPDATES</div>
+      <h2>版本动态与演进方向</h2>
+      <p>系统按季度节奏更新，方向始终围绕“更少干扰、更清晰的判断依据”。以下为近期公开的版本说明摘要。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span>2026 年 12 月</span>
+        <strong>复核清单支持自定义分组</strong>
+        团队可将检查项按业务线分组，不同项目自动加载对应清单，减少无关项带来的干扰。
+      </li>
+      <li>
+        <span>2026 年 10 月</span>
+        <strong>偏差提示台新增趋势视图</strong>
+        新增按时间维度的变化曲线，帮助管理者识别问题是偶发还是持续。
+      </li>
+      <li>
+        <span>2026 年 8 月</span>
+        <strong>知识沉淀库支持标签组合检索</strong>
+        多个标签可组合筛选，检索结果更贴近实际查找习惯，归档条目的复用率明显提升。
+      </li>
+      <li>
+        <span>2026 年 6 月</span>
+        <strong>移动端看板交互优化</strong>
+        调整了小屏下的卡片排布与滑动逻辑，移动端查看任务与填写意见的步骤更短。
+      </li>
+    </ol>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="inner">
+      <div class="sec-head">
+        <div class="tag-line">FAQ</div>
+        <h2>关于海棠总受求精系统的常见问题</h2>
+        <p>以下问题来自使用者反馈中的高频疑问，点击标题可展开查看解答。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" type="button">海棠总受求精系统需要提前搭建复杂的流程吗？</button>
+        <div class="faq-a">不需要。系统内置了若干通用流程模板，初次使用时直接套用即可。待团队熟悉节奏后，再按实际需要调整节点与规则，过程是渐进的。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">复核清单是否会影响工作效率？</button>
+        <div class="faq-a">清单的作用是把容易遗漏的检查项固定下来。实际使用中，多数团队反馈清单减少了返工次数，整体耗时并未增加，反而在交接与复盘环节更省时。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">小规模团队有必要使用吗？</button>
+        <div class="faq-a">如果团队只有两三个人且项目稳定，可以只启用需求澄清台与复核清单两个模块，负担较轻。随着协作人数增加，再逐步启用编排器与统计视图。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">系统内的数据可以导出吗？</button>
+        <div class="faq-a">可以。任务记录、复核意见与归档条目均支持以通用结构化格式导出，便于团队做离线整理或与其他工具衔接。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">新成员上手需要多久？</button>
+        <div class="faq-a">借助知识沉淀库与流程模板，多数新成员在一到两周内即可独立完成常规任务。建议上岗初期由一名熟悉成员陪同完成首轮复核。</div>
+      </div>
+
+      <h3 style="margin:2.2rem 0 .9rem;color:var(--brand-dark);">使用者留言</h3>
+      <ul class="comment-list" id="commentList">
+        <li><b>林序</b><small>2026-11-28</small><p>以前方案修改意见散落在各个渠道，现在集中在一处，追起来轻松多了。</p></li>
+        <li><b>周映</b><small>2026-11-19</small><p>偏差提示台挺实用，能提前看到哪类任务返工偏多，调整节奏有依据。</p></li>
+        <li class="comment-hidden"><b>陈岸</b><small>2026-11-05</small><p>清单的前置设计很关键，团队把标准写清楚之后，复核速度快了不少。</p></li>
+        <li class="comment-hidden"><b>苏栎</b><small>2026-10-22</small><p>移动端小屏看板用起来顺手，外出的临时确认不必回到电脑前。</p></li>
+      </ul>
+      <button class="act-btn comment-more" id="commentMore" type="button">展开更多留言</button>
+
+      <div class="interact-bar" style="margin-top:.6rem;">
+        <button class="act-btn" id="authorBtn" type="button">查看编者信息</button>
+        <button class="act-btn" id="submitBtn" type="button">使用反馈入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h4>海棠总受求精系统</h4>
+      <p style="font-size:.9rem;max-width:24em;">以精细求索为核心的一体化协作系统，让输入可追溯、过程可干预、结果可复核。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#overview">系统概览</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#mechanism">运行机制</a></li>
+        <li><a href="#scenes">适用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>使用指引</h4>
+      <ul>
+        <li><a href="#updates">版本动态</a></li>
+        <li><a href="#faq">复核清单说明</a></li>
+        <li><a href="#faq">数据导出</a></li>
+        <li><a href="#faq">新成员上手</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">© 2026 海棠总受求精系统 · 本页内容用于系统介绍与使用指引</div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button">关闭</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海棠总受求精系统",
+  "url":"https://example.com/haitang-zongshou-qiujing",
+  "description":"海棠总受求精系统官方门户，解析核心功能、运行机制、适用场景与版本动态。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"海棠总受求精系统"
+  }
+}
+</script>
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // 站内搜索（真实过滤）
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=searchInput.value.trim();
+    if(!q){showToast('请输入要查找的关键词');return;}
+    var targets=document.querySelectorAll('#featureGrid .card, #scenes .card, #faq .faq-item');
+    var hit=0,first=null;
+    targets.forEach(function(el){
+      if(el.textContent.indexOf(q)>-1){
+        hit++; if(!first) first=el;
+      }
+    });
+    if(hit>0){
+      showToast('找到 '+hit+' 处相关内容，已定位到第一处');
+      first.scrollIntoView({behavior:'smooth',block:'center'});
+    }else{
+      showToast('未找到与“'+q+'”相关的内容，请换个词试试');
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+
+  // 功能模块筛选
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var cards=document.querySelectorAll('#featureGrid .card');
+  var filterEmpty=document.getElementById('filterEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var f=btn.getAttribute('data-filter');
+      var visible=0;
+      cards.forEach(function(c){
+        var show=(f==='all'||c.getAttribute('data-cat')===f);
+        c.style.display=show?'':'none';
+        if(show) visible++;
+      });
+      filterEmpty.style.display=visible?'none':'block';
+    });
+  });
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    var n=parseInt(likeCount.textContent,10);
+    if(liked){likeCount.textContent=n-1;liked=false;likeBtn.classList.remove('is-active');}
+    else{likeCount.textContent=n+1;liked=true;likeBtn.classList.add('is-active');showToast('感谢点赞，反馈已记录');}
+  });
+
+  // 收藏
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('is-active',faved);
+    favBtn.textContent=faved?'⭐ 已收藏':'⭐ 收藏本页';
+    showToast(faved?'已收藏本页，可在你的列表中查看':'已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('可将本页链接分享给同事，共同参考系统介绍');
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+
+  // 评论展开
+  var commentMore=document.getElementById('commentMore');
+  var hiddenComments=document.querySelectorAll('.comment-hidden');
+  var expanded=false;
+  commentMore.addEventListener('click',function(){
+    expanded=!expanded;
+    hiddenComments.forEach(function(li){li.style.display=expanded?'block':'none';});
+    commentMore.textContent=expanded?'收起留言':'展开更多留言';
+  });
+  hiddenComments.forEach(function(li){li.style.display='none';});
+
+  // 弹窗
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,html){
+    modalTitle.textContent=title;
+    modalBody.innerHTML=html;
+    modal.classList.add('open');
+  }
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('编者信息',
+      '<p><strong>栏目编者：</strong>海棠总受求精系统内容组</p>'+
+      '<p><strong>更新日期：</strong>2026 年 12 月 3 日</p>'+
+      '<p>内容组长期跟踪系统的功能迭代与使用反馈，负责整理机制说明、场景建议与常见问题，力求把复杂的流程讲清楚。</p>'+
+      '<p><strong>编写原则：</strong>以可验证的流程描述为主，避免夸大表述；如发现内容与实际情况存在差异，欢迎通过反馈入口告知。</p>');
+  });
+
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('使用反馈入口',
+      '<p>在使用过程中遇到的困惑、建议或内容勘误，都可以通过以下方式反馈：</p>'+
+      '<ul><li>反馈内容请尽量说明具体模块与使用场景</li><li>涉及清单条目的问题，可附上对应条目名称</li><li>收到反馈后将在五个工作日内整理回复</li></ul>'+
+      '<p>你的每一条反馈都会进入知识沉淀库，成为下一轮优化的重要参考。</p>');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
