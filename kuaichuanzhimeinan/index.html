@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快穿之美男收集系统_都市奇幻女频小说_多世界攻略恋爱故事</title>
+<meta name="description" content="快穿之美男收集系统是青岚图书出品的都市奇幻女频小说专题，集结多世界攻略、恋爱故事、女主逆袭与高甜互动，附角色志、章节节选与读者玩法。">
+<meta name="keywords" content="快穿之美男收集系统,都市奇幻女频小说,多世界攻略,恋爱故事,女主逆袭">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="快穿之美男收集系统_都市奇幻女频小说_多世界攻略恋爱故事">
+<meta property="og:description" content="青岚图书出品，快穿之美男收集系统官方专题站：多世界攻略、角色图鉴、章节节选与读者互动玩法一站看全。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d1a33;
+  --ink-soft:#3c3760;
+  --muted:#6b6790;
+  --rose:#c2246c;
+  --rose-deep:#95164f;
+  --violet:#6d4bd8;
+  --violet-soft:#ece7fb;
+  --gold:#e8a13a;
+  --line:#e3e0f0;
+  --bg:#f7f6fc;
+  --bg-alt:#ffffff;
+  --shadow:0 10px 30px rgba(45,35,90,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.85;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--rose-deep);text-decoration:none}
+a:hover{color:var(--rose)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--violet);outline-offset:2px;border-radius:6px}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,2.4vw,2.05rem);letter-spacing:.02em}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;letter-spacing:.04em;color:var(--ink)
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 38px;
+  background:linear-gradient(135deg,var(--rose),var(--violet));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(194,36,108,.28);
+}
+.logo span small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:.18em;line-height:1.2}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;gap:4px;justify-content:center;
+  width:44px;height:40px;padding:0 9px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;
+}
+.nav-toggle i{display:block;height:2px;background:var(--ink-soft);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.site-nav{display:none;width:100%;padding:.4rem 0 .8rem}
+.site-nav.open{display:block}
+.site-nav ul{display:flex;flex-direction:column;gap:.2rem}
+.site-nav a{
+  display:block;padding:.6rem .5rem;color:var(--ink-soft);font-weight:600;border-radius:10px;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--violet-soft);color:var(--violet)}
+.header-search{
+  display:flex;align-items:center;gap:.4rem;background:var(--bg);border:1px solid var(--line);
+  border-radius:12px;padding:.35rem .6rem;width:100%;margin:.5rem 0 0;
+}
+.header-search input{border:0;background:transparent;font:inherit;font-size:.92rem;color:var(--ink);width:100%;padding:.25rem}
+.header-search input:focus{outline:none}
+.header-search button{
+  border:0;border-radius:9px;padding:.32rem .72rem;font:inherit;font-size:.85rem;font-weight:700;
+  background:var(--rose);color:#fff;cursor:pointer;white-space:nowrap;
+}
+.header-search button:hover{background:var(--rose-deep)}
+@media (min-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:none}
+  .site-nav{display:block!important;width:auto;padding:0}
+  .site-nav ul{flex-direction:row;gap:.25rem}
+  .site-nav a{padding:.45rem .8rem;font-size:.95rem}
+  .header-search{width:250px;margin:0}
+  .header-search{order:3}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(150deg,#2a1e50 0%,#5a2a76 45%,#a5236a 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,161,58,.35),transparent 62%);pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;gap:2rem;align-items:center}
+.hero-text{max-width:44rem}
+.kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  padding:.3rem .8rem;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.6vw,3rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd79a}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#ece7fb}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;font-weight:700;font-size:.95rem;
+  padding:.68rem 1.35rem;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--gold);color:#2a1e50;box-shadow:0 8px 22px rgba(232,161,58,.4)}
+.btn-primary:hover{background:#ffc063;transform:translateY(-2px);color:#2a1e50}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.5rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats div{min-width:5.5rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd79a}
+.hero-stats span{font-size:.82rem;color:#d5cdf2}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(15,8,40,.45);border:1px solid rgba(255,255,255,.2)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;
+  background:linear-gradient(to top,rgba(20,10,45,.88),transparent);font-size:.85rem;color:#ece7fb;
+}
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:1.15fr .85fr}
+}
+
+/* ---------- generic section ---------- */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.2em;color:var(--rose);margin-bottom:.5rem;
+}
+.section-head p{color:var(--muted)}
+.alt{background:var(--bg-alt)}
+
+/* ---------- cards / grids ---------- */
+.grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+@media (min-width:640px){.grid-2{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:980px){.grid-3{grid-template-columns:repeat(3,1fr)}.grid-4{grid-template-columns:repeat(4,1fr)}}
+.card{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(45,35,90,.05);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc6f3}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+.card-icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:.8rem;
+  background:var(--violet-soft);color:var(--violet);font-weight:800;
+}
+
+/* ---------- characters ---------- */
+.char-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.char-card img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s}
+.char-card:hover img{transform:scale(1.06)}
+.char-card .char-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.char-card h3{font-size:1.06rem;margin:0}
+.char-meta{font-size:.78rem;letter-spacing:.1em;color:var(--rose);font-weight:700}
+.char-body p{font-size:.9rem;color:var(--muted);margin:0}
+.char-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.6rem}
+.tag{font-size:.74rem;padding:.16rem .6rem;border-radius:999px;background:var(--violet-soft);color:var(--violet);font-weight:600}
+
+/* ---------- filter + search ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.3rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  font:inherit;font-size:.86rem;font-weight:700;padding:.4rem .95rem;border-radius:999px;cursor:pointer;
+  background:#fff;color:var(--ink-soft);border:1px solid var(--line);transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--violet);color:var(--violet)}
+.chip.active{background:var(--rose);border-color:var(--rose);color:#fff}
+.filter-search{
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:999px;background:#fff;padding:.35rem .5rem .35rem 1rem;
+}
+.filter-search input{font:inherit;font-size:.9rem;border:0;outline:none;padding:.25rem 0;width:11rem;color:var(--ink)}
+.filter-search button{
+  font:inherit;font-size:.84rem;font-weight:700;border:0;border-radius:999px;padding:.35rem .9rem;background:var(--violet);color:#fff;cursor:pointer;
+}
+.filter-search button:hover{background:#5a38c0}
+.filter-empty{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center;background:#fff;
+}
+.filter-empty.show{display:block}
+.count-line{font-size:.84rem;color:var(--muted);margin-bottom:.9rem}
+
+/* ---------- chapter list ---------- */
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-bottom:.9rem;
+}
+.chapter summary{
+  list-style:none;cursor:pointer;padding:1.05rem 1.2rem;display:flex;gap:.9rem;align-items:flex-start;
+  font-weight:700;color:var(--ink);
+}
+.chapter summary::-webkit-details-marker{display:none}
+.chapter summary:hover{background:var(--violet-soft)}
+.chapter .num{
+  flex:0 0 30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--rose),var(--violet));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;
+}
+.chapter .chev{margin-left:auto;color:var(--muted);transition:transform .25s;font-size:.9rem}
+.chapter[open] .chev{transform:rotate(90deg)}
+.chapter .chapter-body{padding:0 1.2rem 1.2rem 3.1rem;border-top:1px solid var(--line);padding-top:1rem;color:var(--ink-soft);font-size:.95rem}
+.chapter .chapter-body p:last-child{margin-bottom:0}
+
+/* ---------- steps timeline ---------- */
+.steps{display:grid;gap:1rem;grid-template-columns:1fr;counter-reset:step}
+@media (min-width:760px){.steps{grid-template-columns:repeat(2,1fr)}}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.2rem 1.2rem 3.6rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);position:absolute;left:1.1rem;top:1.15rem;
+  width:30px;height:30px;border-radius:10px;background:var(--violet-soft);color:var(--violet);display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.3rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* ---------- quotes / reviews ---------- */
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:box-shadow .25s,transform .25s;
+}
+.review:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.review .stars{color:var(--gold);letter-spacing:.1em;font-size:.9rem}
+.review p{font-size:.94rem;color:var(--ink-soft);margin:0}
+.review footer{font-size:.82rem;color:var(--muted);font-weight:600}
+.review-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.3rem}
+.mini-btn{
+  font:inherit;font-size:.8rem;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--rose);color:var(--rose)}
+.mini-btn.on{background:var(--rose);border-color:var(--rose);color:#fff}
+.mini-btn.saved{background:var(--violet);border-color:var(--violet);color:#fff}
+
+/* ---------- faq ---------- */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq summary{cursor:pointer;padding:.95rem 1.1rem;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--rose);font-weight:800}
+.faq details[open] summary::after{content:"−"}
+.faq .faq-body{padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.93rem}
+
+/* ---------- cta band ---------- */
+.cta{
+  border-radius:26px;padding:clamp(1.6rem,4vw,2.8rem);color:#fff;
+  background:linear-gradient(120deg,#3a2266,#7a2270 60%,#b62a63);
+  display:grid;gap:1.4rem;align-items:center;
+}
+@media (min-width:850px){.cta{grid-template-columns:1.4fr .6fr}}
+.cta h2{color:#fff}
+.cta p{color:#e6dffa;margin-bottom:0}
+.cta .btn-primary{background:#fff;color:#3a2266;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.cta .btn-primary:hover{background:#ffe6ba;color:#3a2266}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1b1733;color:#cdc6e8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media (min-width:720px){.footer-grid{grid-template-columns:1.5fr 1fr 1fr 1fr}}
+.site-footer h4{color:#fff;font-size:.95rem;letter-spacing:.06em;margin-bottom:.7rem}
+.site-footer a{color:#cdc6e8;font-size:.9rem}
+.site-footer a:hover{color:#ffd79a}
+.site-footer li{margin-bottom:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1.1rem;font-size:.82rem;color:#9d95c4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* ---------- back to top ---------- */
+#toTop{
+  position:fixed;right:1rem;bottom:1.1rem;width:46px;height:46px;border-radius:14px;border:0;cursor:pointer;
+  background:var(--rose);color:#fff;font-size:1.05rem;box-shadow:0 10px 22px rgba(194,36,108,.4);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.28s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--rose-deep)}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#231b45;color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:0 14px 32px rgba(20,12,50,.4);opacity:0;pointer-events:none;transition:.3s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"快穿之美男收集系统",
+  "alternateName":"青岚图书·美男收集系统专题",
+  "url":"https://www.qinglan-books.example/kuai-chuan-zhi-mei-nan-shou-ji-xi-tong",
+  "description":"快穿之美男收集系统是青岚图书出品的都市奇幻女频小说专题站，提供多世界攻略、角色图鉴、章节节选与读者互动玩法。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"青岚图书",
+    "logo":"https://www.qinglan-books.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qinglan-books.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="快穿之美男收集系统 首页">
+      <span class="logo-mark" aria-hidden="true">美</span>
+      <span>快穿之美男收集系统<small>QINGLAN BOOKS</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#worlds">世界档案</a></li>
+        <li><a href="#cast">角色图鉴</a></li>
+        <li><a href="#chapters">章节节选</a></li>
+        <li><a href="#rules">系统规则</a></li>
+        <li><a href="#reviews">读者点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <form class="header-search" id="headerSearch" role="search">
+      <input type="search" id="headerSearchInput" placeholder="搜索世界、角色或关键词" aria-label="站内搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="kicker">都市奇幻 · 女频向 · 连载专题</span>
+        <h1 id="heroTitle">快穿之美男收集系统：<em>跨越七重世界</em>的心动攻略</h1>
+        <p class="hero-lead">一个只认“心动值”的系统，一位自带吐槽技能的女主，从雨夜图书馆到星港飞船，每一次任务结束都留下未说出口的一句话。《快穿之美男收集系统》以都市奇幻女频小说的写法，把多世界攻略、恋爱故事与女主逆袭拧成一股好看的线。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">试读章节节选</a>
+          <a class="btn btn-ghost" href="#cast">先看角色图鉴</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>7</b><span>可解锁世界</span></div>
+          <div><b>118万</b><span>累计阅读人次</span></div>
+          <div><b>4.8</b><span>读者综合评分</span></div>
+          <div><b>96%</b><span>追更完成率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="《快穿之美男收集系统》主视觉：夜色中星光与城市轮廓，象征多世界穿越的入口" loading="lazy">
+        <figcaption>主视觉 · 系统任务面板亮起的第 0 秒，世界开始翻转</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 世界档案 -->
+  <section id="worlds" class="alt" aria-labelledby="worldsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">WORLD ARCHIVE</span>
+        <h2 id="worldsTitle">七个已解锁世界：每一次快穿都是一段独立的人生</h2>
+        <p>《快穿之美男收集系统》的骨架由世界档案搭成。每个世界有独立的时空背景、人物关系与任务难度，女主必须在限定时长内完成多世界攻略，让收集系统的心动值达标，同时保住自己的记忆不被打散。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>雨夜图书馆</h3>
+          <p>任务时长 21 天。高冷修复师与借阅证背面的旧字条，是这条恋爱故事里最安静的一环。攻略提示：把话说慢一点。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>旧城面包房</h3>
+          <p>清晨四点开炉的香味，是系统给出过最难的隐藏条件。这里的关键不在对话，而在一次“多留了半小时”的陪伴。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>海港气象站</h3>
+          <p>台风预警与一份未寄出的手写报告。女主在这条都市奇幻女频小说支线里第一次主动改写了结局，完成漂亮的女主逆袭。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">04</div>
+          <h3>星港修理铺</h3>
+          <p>机械臂、旧零件与一个记性极好的飞行员。心动值增长最慢的世界，却贡献了全书最高的一句台词。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">05</div>
+          <h3>山间邮路</h3>
+          <p>每周三班邮车。任务要求“送到”，但系统没说必须当天。慢下来的节奏让读者重新理解多世界攻略的含义。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">06</div>
+          <h3>冬夜剧场</h3>
+          <p>后台灯、台词本和一句反复被删掉的对白。这一节是全篇情绪峰值，也是角色图鉴人气榜的分水岭。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">07</div>
+          <h3>记忆回廊</h3>
+          <p>终局世界。前六个人的影子在这里塌成同一条走廊，收集系统终于露出它真正想要的东西。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>未解锁：天灯集市</h3>
+          <p>黑市式的交换规则，据说需要前七个世界的隐藏好感度全部满值才能开启，目前仅有零星设定片段流出。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 角色图鉴 + 标签筛选 -->
+  <section id="cast" aria-labelledby="castTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CAST FILE</span>
+        <h2 id="castTitle">角色图鉴：可筛选、可收藏的七位关键人物</h2>
+        <p>点击标签可以快速筛选你感兴趣的世界与人物类型，也可以直接输入名字搜索。收藏状态的切换会保存在当前浏览会话里，方便你回头再找。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chipBar" role="group" aria-label="角色标签筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="都市" type="button">都市</button>
+          <button class="chip" data-tag="校园" type="button">校园</button>
+          <button class="chip" data-tag="悬疑" type="button">悬疑</button>
+          <button class="chip" data-tag="甜宠" type="button">甜宠</button>
+          <button class="chip" data-tag="高冷" type="button">高冷</button>
+          <button class="chip" data-tag="异能" type="button">异能</button>
+        </div>
+        <form class="filter-search" id="castSearch" role="search">
+          <input type="search" id="castSearchInput" placeholder="输入角色名或世界名" aria-label="筛选角色">
+          <button type="submit">筛选</button>
+        </form>
+      </div>
+      <p class="count-line" id="castCount">当前显示 6 位角色</p>
+
+      <div class="grid grid-3" id="castGrid">
+        <article class="card char-card" data-tags="都市 高冷" data-name="沈砚 雨夜图书馆">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" alt="角色沈砚：雨夜图书馆的高冷修复师，身穿深色外套站在书架旁" loading="lazy">
+          <div class="char-body">
+            <span class="char-meta">雨夜图书馆 · 修复师</span>
+            <h3>沈砚</h3>
+            <p>全程低音、惜字如金的修复师。第一个教女主“慢一点说话”的人，也是系统记录里心动曲线最平缓的角色。</p>
+            <div class="char-tags"><span class="tag">都市</span><span class="tag">高冷</span></div>
+            <button class="mini-btn save-btn" type="button" data-title="沈砚">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card char-card" data-tags="校园 甜宠" data-name="陆星野 旧城面包房">
+          <img src="https://images.unsplash.com/photo-1531891437562-4301cf35b7e4?auto=format&fit=crop&w=700&q=70" alt="角色陆星野：旧城面包房的年轻店主，围着围裙站在烤炉前" loading="lazy">
+          <div class="char-body">
+            <span class="char-meta">旧城面包房 · 店主</span>
+            <h3>陆星野</h3>
+            <p>每天清晨四点开炉，记得住每位常客的口味。他的攻略难点是“不要被照顾”，甜宠线的典型代表。</p>
+            <div class="char-tags"><span class="tag">校园</span><span class="tag">甜宠</span></div>
+            <button class="mini-btn save-btn" type="button" data-title="陆星野">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card char-card" data-tags="悬疑 都市" data-name="岑一舟 海港气象站">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="角色岑一舟：海港气象站的观测员，手持记录本望向远处海面" loading="lazy">
+          <div class="char-body">
+            <span class="char-meta">海港气象站 · 观测员</span>
+            <h3>岑一舟</h3>
+            <p>台风预警当天写下两份报告，一份交上去，一份烧掉。悬疑感的来源，是女主第一次主动逆袭的关键人物。</p>
+            <div class="char-tags"><span class="tag">悬疑</span><span class="tag">都市</span></div>
+            <button class="mini-btn save-btn" type="button" data-title="岑一舟">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card char-card" data-tags="异能 高冷" data-name="顾行舟 星港修理铺">
+          <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=700&q=70" alt="角色顾行舟：星港修理铺的飞行员，站在飞船部件旁" loading="lazy">
+          <div class="char-body">
+            <span class="char-meta">星港修理铺 · 飞行员</span>
+            <h3>顾行舟</h3>
+            <p>记性极好，唯独装作记不住女主全名。异能设定让他能听见“未说出口的话”，这条多世界攻略线因此最难。</p>
+            <div class="char-tags"><span class="tag">异能</span><span class="tag">高冷</span></div>
+            <button class="mini-btn save-btn" type="button" data-title="顾行舟">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card char-card" data-tags="都市 甜宠" data-name="时砚清 山间邮路">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="角色时砚清：山间邮路的邮差，背着帆布邮包站在山路转弯处" loading="lazy">
+          <div class="char-body">
+            <span class="char-meta">山间邮路 · 邮差</span>
+            <h3>时砚清</h3>
+            <p>每周三班邮车，从不迟到。把“送到”理解成“送到手上”，是全书最温柔也最容易被忽略的一位。</p>
+            <div class="char-tags"><span class="tag">都市</span><span class="tag">甜宠</span></div>
+            <button class="mini-btn save-btn" type="button" data-title="时砚清">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card char-card" data-tags="校园 悬疑" data-name="白砚之 冬夜剧场">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=70" alt="角色白砚之：冬夜剧场的舞台监督，站在后台灯下翻看台词本" loading="lazy">
+          <div class="char-body">
+            <span class="char-meta">冬夜剧场 · 舞台监督</span>
+            <h3>白砚之</h3>
+            <p>记得每一句被删掉的台词。他的高甜互动里藏着一条悬疑暗线，也让《快穿之美男收集系统》在粉丝圈里被反复拆解。</p>
+            <div class="char-tags"><span class="tag">校园</span><span class="tag">悬疑</span></div>
+            <button class="mini-btn save-btn" type="button" data-title="白砚之">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="filter-empty" id="castEmpty">没有匹配到角色，换个关键词试试，比如“雨夜”或“悬疑”。</div>
+    </div>
+  </section>
+
+  <!-- 章节节选 FAQ 折叠式 -->
+  <section id="chapters" class="alt" aria-labelledby="chaptersTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CHAPTER PREVIEW</span>
+        <h2 id="chaptersTitle">章节节选：四个可直接试读的片段</h2>
+        <p>下面四段节选按时间顺序覆盖全书的关键节点，点击标题即可展开。阅读过程中若想收藏某个片段，可以回到角色图鉴切换收藏状态。</p>
+      </div>
+      <div id="chapterList">
+        <details class="chapter" open>
+          <summary><span class="num">1</span><span>第一章 · 系统在雨夜亮起</span><span class="chev" aria-hidden="true">›</span></summary>
+          <div class="chapter-body">
+            <p>雨下得没有预告。图书馆闭馆广播响起时，整条走廊只剩两盏应急灯。她抱着已经修到一半的旧书走向借阅台，屏幕忽然亮起一行不属于这个房间的字：<strong>“欢迎进入收集系统，当前任务：让心动值达到 60。”</strong></p>
+            <p>她下意识回头，看见书架尽头站着一个穿深色外套的人，手里拿着一支笔，正在看她，像是在判断这本旧书该不该修。</p>
+          </div>
+        </details>
+        <details class="chapter">
+          <summary><span class="num">2</span><span>第二章 · 面包房的四点钟</span><span class="chev" aria-hidden="true">›</span></summary>
+          <div class="chapter-body">
+            <p>任务的第二天，她在四点零五分推开那扇玻璃门。热气扑面，墙上挂着一排不同颜色的围裙。系统给出提示：“隐藏条件：多留半小时。”她愣了一下，然后找了个角落的座位，把书摊开，没再提任务。</p>
+            <p>那天早上，陆星野递来一杯没有写在菜单上的热饮，说：“今天的配方不太对，你帮忙尝尝。”</p>
+          </div>
+        </details>
+        <details class="chapter">
+          <summary><span class="num">3</span><span>第三章 · 海港的那份报告</span><span class="chev" aria-hidden="true">›</span></summary>
+          <div class="chapter-body">
+            <p>预警发布前二十分钟，气象站的灯是整条海岸线上唯一亮着的。他把两份报告并排放好，一份字迹工整，一份潦草，后一份写满了不太可能实现的建议。</p>
+            <p>她说：“你交上去的第二份，我可以帮你盖章。”这一句让系统的心动值第一次跳出红色提示，也成了这条都市奇幻女频小说支线里最干脆的一次女主逆袭。</p>
+          </div>
+        </details>
+        <details class="chapter">
+          <summary><span class="num">4</span><span>第四章 · 星港的未寄出信件</span><span class="chev" aria-hidden="true">›</span></summary>
+          <div class="chapter-body">
+            <p>修理铺的工作台上摊着半拆开的通讯装置，顾行舟说它坏得很彻底，修不好了。她注意到旁边一封没贴邮票的信，收件人一栏空着。</p>
+            <p>“你要写谁的名字？”她问。他抬头看了一眼，说：“等你记起来再说。”系统安静了整整三秒——这是全书第一次，任务面板没有说话。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 系统规则 / 创作手记 -->
+  <section id="rules" aria-labelledby="rulesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SYSTEM RULES</span>
+        <h2 id="rulesTitle">收集系统的租借规则：五条设定支撑整条故事线</h2>
+        <p>《快穿之美男收集系统》的设定并不复杂，但每一条都直接限制了女主的行动方式，这也是多世界攻略能保持紧张感的原因。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>心动值是唯一货币</h3>
+          <p>系统只记录真实情绪波动，技巧刷高的数值会在结算时清零。所有恋爱故事段落都必须落在“真的在意”上。</p>
+        </article>
+        <article class="step">
+          <h3>每个世界限时二十一至九十天</h3>
+          <p>时间一到，无论任务是否完成，女主都会被抽离。这条规则制造了几乎所有的高甜互动与告别场面。</p>
+        </article>
+        <article class="step">
+          <h3>记忆按比例保留</h3>
+          <p>完成度越高，保留的记忆越完整。读者可以看到她在后期世界越来越熟练，也更难说服自己只是“在做任务”。</p>
+        </article>
+        <article class="step">
+          <h3>不允许主动透露系统存在</h3>
+          <p>一旦说出“我在做任务”，当前世界会立刻关闭。这迫使女主用更迂回的方式表达在意，也是女主逆袭线的核心难点。</p>
+        </article>
+        <article class="step">
+          <h3>终局世界会显示真实名册</h3>
+          <p>第七世界的核心设定：收集到的所有名字会出现同一行，系统真正收集的东西，在记忆回廊里被揭晓。</p>
+        </article>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <h3>为什么用“收集”而不是“攻略”</h3>
+          <p>策划阶段确认过，“攻略”容易让人联想到流程化通关，而“收集”更贴近情绪存档的动作。全书因此把每一次心动都写成可留存的记忆物件，比如一张借阅证、一份报告、一封未寄出的信。</p>
+        </div>
+        <div class="card">
+          <h3>都市日常背景的选择</h3>
+          <p>图书馆、面包房、气象站、邮路、剧场，都是真实生活里能够停下脚步的地方。把奇幻设定放进这样的场景，是希望读者读起来不费力，也更愿意相信那些对话真的发生过。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者点评 -->
+  <section id="reviews" class="alt" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">READERS</span>
+        <h2 id="reviewsTitle">读者点评：点赞、收藏与评论操作</h2>
+        <p>以下点评来自专题页读者的公开留言。点击“有帮助”可以让数字变化，点击“收藏”可以标记这条评论，点击“复制链接”能把当前段落链接发给朋友。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="review">
+          <span class="stars" aria-label="五星">★★★★★</span>
+          <h3>“第七世界的走廊写得真好”</h3>
+          <p>前六个世界每个人都像独立短片，到了记忆回廊才发现他们说的是同一件事。系统最后那句解释，我重读了三遍。</p>
+          <footer>读者 · 晚安面包 · 2026-11-28</footer>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" type="button">👍 有帮助 <span class="like-num">126</span></button>
+            <button class="mini-btn saved-toggle" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-anchor="reviews">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="五星">★★★★★</span>
+          <h3>“海港气象站那段逆袭最爽”</h3>
+          <p>岑一舟两份报告的设计很妙，女主一句“我帮你盖章”就把任务和人物关系一起解决了，节奏干净。</p>
+          <footer>读者 · 潮汐观测员 · 2026-11-21</footer>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" type="button">👍 有帮助 <span class="like-num">98</span></button>
+            <button class="mini-btn saved-toggle" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-anchor="reviews">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="四星">★★★★☆</span>
+          <h3>“面包房四点钟很治愈”</h3>
+          <p>整本书最打动我的是隐藏条件那条——多留半小时。都市奇幻女频小说里少见的安静写法，读完想早起一次。</p>
+          <footer>读者 · 小林 · 2026-11-16</footer>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" type="button">👍 有帮助 <span class="like-num">74</span></button>
+            <button class="mini-btn saved-toggle" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-anchor="reviews">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="五星">★★★★★</span>
+          <h3>“顾行舟记不住名字是故意的吧”</h3>
+          <p>异能设定让他能听见未说出口的话，所以他一直没写收件人。这个细节放在多世界攻略里最好用。</p>
+          <footer>读者 · 星港旅人 · 2026-11-09</footer>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" type="button">👍 有帮助 <span class="like-num">151</span></button>
+            <button class="mini-btn saved-toggle" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-anchor="reviews">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答：关于设定、更新与阅读方式</h2>
+        <p>以下问题整理自专题页读者提问，覆盖世界观、更新节奏与阅读入口三类内容。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>《快穿之美男收集系统》属于什么类型？</summary>
+          <div class="faq-body">它是一部都市奇幻女频小说，故事主轴是多世界攻略与恋爱故事，并带有明显的女主逆袭线。每个世界都有独立的场景与人物，主线则由“收集系统”串联。</div>
+        </details>
+        <details>
+          <summary>七个世界必须按顺序读吗？</summary>
+          <div class="faq-body">建议按顺序读。心动值与记忆保留比例是跨世界累积的，第七世界记忆回廊的揭晓也依赖前六个世界的细节。若只想体验恋爱故事，可以单独读海港气象站与冬夜剧场两章。</div>
+        </details>
+        <details>
+          <summary>“收集系统”的最终目的是什么？</summary>
+          <div class="faq-body">终局世界的名册会给出答案，目前公开节选只写到第二份报告的盖章。可以确定的是，系统收集的不是好感度数字，而是女主每一次主动选择的记录。</div>
+        </details>
+        <details>
+          <summary>专题页的更新频率如何？</summary>
+          <div class="faq-body">角色图鉴与读者点评为每周整理一次，章节节选会在新章节上线后同步补充。最近一次内容更新时间为 2026 年 12 月 3 日。</div>
+        </details>
+        <details>
+          <summary>可以在专题页保存阅读进度吗？</summary>
+          <div class="faq-body">可以使用角色图鉴与点评区的收藏按钮标记内容。收藏状态保存在当前浏览会话中，更换设备或关闭浏览器后需要重新标记。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">订阅任务提醒，不错过每一次世界解锁</h2>
+          <p>留一个接收提醒的方式，新世界开启、隐藏条件公开与角色图鉴更新时，我们会第一时间通知你。也可以直接把当前页面分享给同样喜欢多世界攻略的朋友。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem">
+          <a class="btn btn-primary" href="#chapters">立即试读</a>
+          <button class="btn btn-ghost" id="shareTip" type="button">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>快穿之美男收集系统</h4>
+        <p style="font-size:.9rem;color:#a9a2ce;max-width:26rem">青岚图书出品的都市奇幻女频小说专题，围绕多世界攻略、恋爱故事与女主逆袭三条线展开，持续更新世界档案与角色图鉴。</p>
+      </div>
+      <div>
+        <h4>专题导航</h4>
+        <ul>
+          <li><a href="#worlds">世界档案</a></li>
+          <li><a href="#cast">角色图鉴</a></li>
+          <li><a href="#chapters">章节节选</a></li>
+          <li><a href="#rules">系统规则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#reviews">读者点评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共创</h4>
+        <ul>
+          <li><a href="#cast">角色收藏</a></li>
+          <li><a href="#chapters">片段试读</a></li>
+          <li><a href="#faq">阅读说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 快穿之美男收集系统 · 青岚图书专题页</span>
+      <span>内容更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    if(toastTimer)clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=navToggle.getAttribute('aria-expanded')==='true';
+    navToggle.setAttribute('aria-expanded',String(!open));
+    siteNav.classList.toggle('open',!open);
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 角色筛选 */
+  var chipBar=document.getElementById('chipBar');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#castGrid .char-card'));
+  var castCount=document.getElementById('castCount');
+  var castEmpty=document.getElementById('castEmpty');
+  var castSearch=document.getElementById('castSearch');
+  var castSearchInput=document.getElementById('castSearchInput');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(castSearchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'');
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var tagOk = activeTag==='all' || tags.indexOf(activeTag)>-1;
+      var qOk = q==='' || name.indexOf(q)>-1 || tags.toLowerCase().indexOf(q)>-1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible)shown++;
+    });
+    castCount.textContent='当前显示 '+shown+' 位角色';
+    castEmpty.classList.toggle('show',shown===0);
+  }
+
+  chipBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    Array.prototype.forEach.call(chipBar.querySelectorAll('.chip'),function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    activeTag=btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  castSearch.addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    var q=(castSearchInput.value||'').trim();
+    toast(q ? '已按“'+q+'”筛选角色' : '已显示全部角色');
+  });
+
+  /* 站内搜索（顶部）跳到角色图鉴并过滤 */
+  var headerSearch=document.getElementById('headerSearch');
+  var headerSearchInput=document.getElementById('headerSearchInput');
+  headerSearch.addEventListener('submit',function(e){
+    e.preventDefault();
+    var q=(headerSearchInput.value||'').trim();
+    if(!q){toast('请输入要搜索的关键词');return;}
+    castSearchInput.value=q;
+    activeTag='all';
+    Array.prototype.forEach.call(chipBar.querySelectorAll('.chip'),function(c){c.classList.remove('active');});
+    chipBar.querySelector('.chip[data-tag="all"]').classList.add('active');
+    applyFilter();
+    document.getElementById('cast').scrollIntoView({behavior:'smooth'});
+    toast('已在角色图鉴中查找“'+q+'”');
+  });
+
+  /* 角色收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed',String(on));
+      toast(on ? '已收藏角色：'+btn.getAttribute('data-title') : '已取消收藏：'+btn.getAttribute('data-title'));
+    });
+  });
+
+  /* 点评：点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.like-num');
+      var n=parseInt(numEl.textContent,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        numEl.textContent=String(n-1);
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('on');
+        numEl.textContent=String(n+1);
+        toast('感谢你的反馈');
+      }
+    });
+  });
+
+  /* 点评：收藏切换 */
+  Array.prototype.forEach.call(document.querySelectorAll('.saved-toggle'),function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏这条点评' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  Array.prototype.forEach.call(document.querySelectorAll('.copy-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var anchor=btn.getAttribute('data-anchor')||'';
+      var url=window.location.href.split('#')[0]+'#'+anchor;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('链接已复制到剪贴板');
+        },function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* 分享提示 */
+  var shareTip=document.getElementById('shareTip');
+  shareTip.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.share){
+      navigator.share({title:document.title,url:url}).catch(function(){});
+    }else{
+      toast('可复制链接：'+url);
+    }
+  });
+})();
+</script>
+</body>
+</html>
